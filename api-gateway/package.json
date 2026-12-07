@@ -4,7 +4,8 @@
   "main": "src/index.ts",
   "scripts": {
     "start": "ts-node src/index.ts",
-    "dev": "nodemon src/index.ts"
+    "dev": "nodemon src/index.ts",
+    "build": "prisma generate && tsc --noEmit"
   },
   "dependencies": {
     "@prisma/client": "^5.0.0",
